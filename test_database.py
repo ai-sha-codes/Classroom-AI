@@ -5,9 +5,9 @@ from database import (
     get_available_classrooms,
     add_teacher_leave,
     cancel_teacher_leave,
-    get_leave_records
+    get_leave_records,
+    book_makeup_class
 )
-
 
 print("\n========== TEACHERS ==========")
 
